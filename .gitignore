@@ -1,0 +1,10 @@
+# Efinity derleme ciktilari (Compile ile yeniden uretilir)
+efinity_proje/outflow/
+efinity_proje/work_*/
+efinity_proje/ip/
+efinity_proje/*.lock
+efinity_proje/*.bak
+
+# Simulasyon ciktilari
+*.out
+*.vcd

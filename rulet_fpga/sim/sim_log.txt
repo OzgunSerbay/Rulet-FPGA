@@ -1,0 +1,134 @@
+
+====== FPGA RULET MASASI  -  Kuantek TriPi ======
+Bahis tuslari:  K=Kirmizi  S=Siyah  T=Tek  C=Cift
+                A=1-18     B=19-36  Y=Yesil (0)
+Cevir: Enter, Bosluk veya karttaki buton
+X=Bahisleri temizle  R=Oyunu sifirla  ?=Yardim
+Her bahis 10 puan. Yesil 35'e 1, digerleri 1'e 1 oder
+
+Bahisler: - - - - - - - | Tutar: 0 | Bakiye: 100
+>
+
+----- TEST 1: gecersiz tus ve bahissiz cevirme -----
+ 
+Gecersiz tus. Yardim icin ? basin.
+> 
+Once bahis secin! (K S T C A B Y)
+>
+
+----- TEST 2: K + T + A (buyuk/kucuk harf) ve Enter -----
+ 
+Bahisler: K - - - - - - | Tutar: 10 | Bakiye: 100
+> 
+Bahisler: K - T - - - - | Tutar: 20 | Bakiye: 100
+> 
+Bahisler: K - T - A - - | Tutar: 30 | Bakiye: 100
+> 
+Cark donuyor .....................
+>>> Sayi: 27  KIRMIZI  TEK  19-36
+    Kazanan bahisler: K T 
+    Yatirilan: 30  Geri alinan: 40  => KAZANDINIZ!
+
+Bahisler: K - T - A - - | Tutar: 30 | Bakiye: 110
+>
+
+----- TEST 3: sadece yesil, karttaki butonla cevir -----
+ 
+Bahisler: - - - - - - - | Tutar: 0 | Bakiye: 110
+> 
+Bahisler: - - - - - - Y | Tutar: 10 | Bakiye: 110
+> 
+Cark donuyor .....................
+>>> Sayi: 15  SIYAH  TEK  1-18
+    Kazanan bahisler: yok
+    Yatirilan: 10  Geri alinan: 0  => KAYBETTINIZ
+
+Bahisler: - - - - - - Y | Tutar: 10 | Bakiye: 100
+>
+
+----- TEST 4: yardim ve sifirlama -----
+ Bahis tuslari:  K=Kirmizi  S=Siyah  T=Tek  C=Cift
+                A=1-18     B=19-36  Y=Yesil (0)
+Cevir: Enter, Bosluk veya karttaki buton
+X=Bahisleri temizle  R=Oyunu sifirla  ?=Yardim
+Her bahis 10 puan. Yesil 35'e 1, digerleri 1'e 1 oder
+
+Bahisler: - - - - - - Y | Tutar: 10 | Bakiye: 100
+> 
+Oyun sifirlandi. Bakiye: 100 puan.
+
+Bahisler: - - - - - - - | Tutar: 0 | Bakiye: 100
+>
+
+----- TEST 5: 7 bahis birden, bakiye bitene kadar -----
+ 
+Bahisler: - - - - - - - | Tutar: 0 | Bakiye: 100
+> 
+Bahisler: K - - - - - - | Tutar: 10 | Bakiye: 100
+> 
+Bahisler: K S - - - - - | Tutar: 20 | Bakiye: 100
+> 
+Bahisler: K S T - - - - | Tutar: 30 | Bakiye: 100
+> 
+Bahisler: K S T C - - - | Tutar: 40 | Bakiye: 100
+> 
+Bahisler: K S T C A - - | Tutar: 50 | Bakiye: 100
+> 
+Bahisler: K S T C A B - | Tutar: 60 | Bakiye: 100
+> 
+Bahisler: K S T C A B Y | Tutar: 70 | Bakiye: 100
+> 
+Cark donuyor .....................
+>>> Sayi: 12  KIRMIZI  CIFT  1-18
+    Kazanan bahisler: K C A 
+    Yatirilan: 70  Geri alinan: 60  => KAYBETTINIZ
+
+Bahisler: K S T C A B Y | Tutar: 70 | Bakiye: 90
+> 
+Cark donuyor .....................
+>>> Sayi: 8  SIYAH  CIFT  1-18
+    Kazanan bahisler: S C A 
+    Yatirilan: 70  Geri alinan: 60  => KAYBETTINIZ
+
+Bahisler: K S T C A B Y | Tutar: 70 | Bakiye: 80
+> 
+Cark donuyor .....................
+>>> Sayi: 12  KIRMIZI  CIFT  1-18
+    Kazanan bahisler: K C A 
+    Yatirilan: 70  Geri alinan: 60  => KAYBETTINIZ
+
+Bahisler: K S T C A B Y | Tutar: 70 | Bakiye: 70
+> 
+Cark donuyor .....................
+>>> Sayi: 22  SIYAH  CIFT  19-36
+    Kazanan bahisler: S C B 
+    Yatirilan: 70  Geri alinan: 60  => KAYBETTINIZ
+
+Bahisler: K S T C A B Y | Tutar: 70 | Bakiye: 60
+> 
+Yetersiz bakiye! Bahsi azaltin veya R'ye basin.
+>
+
+----- TEST 6: 200 rastgele cevirme (ekrana yazilmadan) -----
+  20 cevirme tamam
+  40 cevirme tamam
+  60 cevirme tamam
+  80 cevirme tamam
+  100 cevirme tamam
+  120 cevirme tamam
+  140 cevirme tamam
+  160 cevirme tamam
+  180 cevirme tamam
+  200 cevirme tamam
+
+================ OZET ================
+Toplam cevirme        : 206
+Ekranda sonuc satiri  : 206
+Gelen farkli sayi     : 37 / 37
+Histogram (0..36)     : 5 4 5 5 6 8 12 3 7 2 5 8 7 5 3 10 11 6 5 5 6 3 7 6 7 2 4 5 2 6 10 7 4 2 4 5 4
+Gecersiz tus mesaji   : 1
+Bahis yok mesaji      : 1
+Yetersiz bakiye mesaji: 1
+Kazanma LED modu      : 1
+SONUC: TUM TESTLER GECTI
+tb_rulet.v:261: $finish called at 294439015000 (1ps)
